@@ -1,6 +1,11 @@
-WenCFO.com
 
-ssh -i ~/wencfo/key/ssh/wencfo.pem ubuntu@146.56.229.201
+开发日志请阅读：`开发记录.md`
 
-V0.1: 实现API调用，能完成财务小工具的使用；部署在网页上。
-DDL：March31
+## 本地开发启动
+
+启动FastAPI后端：
+```bash
+cd backend
+uvicorn main:app --host 127.0.0.1 --port 8000
+```
+
