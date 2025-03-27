@@ -12,7 +12,7 @@ logging.basicConfig(level=logging.INFO)
 
 app = FastAPI()
 
-# ✅ 跨域配置
+# ✅ 跨域配置 | 部署在线上的话需要修改
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"], # allow_origins=["https://logicgate.com.cn"],
