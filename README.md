@@ -1,6 +1,8 @@
-开发日志请阅读：`开发记录.md`
+注意：在config文件和backend/main.py中都直接硬编码了api-key
 
 ## 本地开发启动流程
+
+### 原内核部分
 
 1、启动FastAPI后端：
 
@@ -15,13 +17,27 @@ uvicorn main:app --host 127.0.0.1 --port 8000
 2、启动前端页面：
 `index.html` => open live server
 
+### Manus模组部分
+
+```bash
+### Run OpenManus
+python main.py
+
+### MCP tool version, run:
+python run_mcp.py
+
+### unstable multi-agent version, run:
+python run_flow.py
+```
+
 ## 依赖环境和组件
 
 python=3.12, conda: wencfo in wsl ubuntu22.04
 
 ### OpenManus内核
 
-Fork了OpenManus的内核后，建立了新的分支`finance`
+配置文件：config.toml
+
 
 ### DeepSeek API 相关
 

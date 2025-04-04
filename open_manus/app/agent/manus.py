@@ -10,7 +10,7 @@ from app.tool import Terminate, ToolCollection
 from app.tool.browser_use_tool import BrowserUseTool
 from app.tool.python_execute import PythonExecute
 from app.tool.str_replace_editor import StrReplaceEditor
-
+ 
 
 class Manus(ToolCallAgent):
     """A versatile general-purpose agent."""

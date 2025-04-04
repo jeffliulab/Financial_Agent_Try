@@ -7,6 +7,11 @@ from slowapi.util import get_remote_address
 from slowapi.errors import RateLimitExceeded
 import logging
 
+"""
+注意：本文件使用了硬编码，请不要将本文件直接上传到云端
+在上传云端前，请记得先进行密钥分离和管理
+"""
+
 # ✅ 初始化日志（可选）
 logging.basicConfig(level=logging.INFO)
 
