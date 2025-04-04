@@ -1,11 +1,54 @@
-
 开发日志请阅读：`开发记录.md`
 
-## 本地开发启动
+## 本地开发启动流程
 
-启动FastAPI后端：
+1、启动FastAPI后端：
+
+首先进入wencfo conda env
+
+然后启动：
 ```bash
 cd backend
 uvicorn main:app --host 127.0.0.1 --port 8000
 ```
+
+2、启动前端页面：
+`index.html` => open live server
+
+## 依赖环境和组件
+
+python=3.12, conda: wencfo in wsl ubuntu22.04
+
+### OpenManus内核
+
+Fork了OpenManus的内核后，建立了新的分支`finance`
+
+### DeepSeek API 相关
+
+先安装OpenManus内核，然后安装以下组件：
+
+```bash
+pip install fastapi        # FastAPI 框架
+pip install "uvicorn[standard]"    # 用于启动 FastAPI 服务器
+pip install openai                 # OpenAI API 客户端
+pip install slowapi                # 用于速率限制
+pip install python-multipart       # FastAPI 上传文件依赖
+```
+
+### 自动化Web浏览器的Python库
+
+```bash
+pip install playwright
+playwright install # 安装所有支持的浏览器，包括Chromium
+playwright install --dry-run # 查看浏览器信息
+```
+
+
+## 开发记录
+
+25年3月23日开始开发第一版，第一版的目标是实现财务工具使用功能、回答财务知识、构建财务知识库等。
+
+在没有财务知识库，仅仅调用API的时候，可以看到CFO的回答能力很差，无法回答专业的财务问题：
+
+![alt text](docs/V1/1.png)
 
