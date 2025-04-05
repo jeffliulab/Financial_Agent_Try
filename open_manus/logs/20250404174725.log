@@ -1,0 +1,10 @@
+2025-04-04 17:48:16.910 | WARNING  | __main__:main:15 - Processing your request...
+2025-04-04 17:48:16.912 | INFO     | app.agent.base:run:140 - Executing step 1/20
+2025-04-04 17:48:17.113 | ERROR    | app.llm:ask_tool:763 - OpenAI API error: Error code: 401 - {'error': {'code': 'authentication_error', 'message': 'Invalid Anthropic API Key', 'type': 'invalid_request_error', 'param': None}}
+2025-04-04 17:48:17.114 | ERROR    | app.llm:ask_tool:765 - Authentication failed. Check API key.
+2025-04-04 17:48:18.186 | ERROR    | app.llm:ask_tool:763 - OpenAI API error: Error code: 401 - {'error': {'code': 'authentication_error', 'message': 'Invalid Anthropic API Key', 'type': 'invalid_request_error', 'param': None}}
+2025-04-04 17:48:18.186 | ERROR    | app.llm:ask_tool:765 - Authentication failed. Check API key.
+2025-04-04 17:48:19.288 | ERROR    | app.llm:ask_tool:763 - OpenAI API error: Error code: 401 - {'error': {'code': 'authentication_error', 'message': 'Invalid Anthropic API Key', 'type': 'invalid_request_error', 'param': None}}
+2025-04-04 17:48:19.288 | ERROR    | app.llm:ask_tool:765 - Authentication failed. Check API key.
+2025-04-04 17:48:22.851 | ERROR    | app.llm:ask_tool:763 - OpenAI API error: Error code: 401 - {'error': {'code': 'authentication_error', 'message': 'Invalid Anthropic API Key', 'type': 'invalid_request_error', 'param': None}}
+2025-04-04 17:48:22.851 | ERROR    | app.llm:ask_tool:765 - Authentication failed. Check API key.
