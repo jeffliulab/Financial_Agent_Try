@@ -2262,5 +2262,98 @@ OpenManus 模块通过多层次结构实现复杂任务的自动执行和工具�
 - 本文档旨在为整合 WenCFO Agent 与 OpenManus 模块提供一个全面、抽象的说明，便于在后续逐步查看具体文件内容时更新【猜测】部分，并明确各模块功能与调用关系。
 - 下次继续交流时，请根据实际提供的具体脚本内容，我们将进一步细化和确认各部分的描述，同时讨论如何将各功能整合进现有系统。
 
-----------------------代码内容-----------------------
-
+初始OpenManus核心文件
+```
+WenCFO Agent
+- backend
+  - main.py，后端应用，Fast API Web，用来创建一个聊天接口
+- docs
+  - backup，备份文件  
+  - V1，存放V1版本的相关文件 
+- www 
+  - index.html，一个简易的前端页面，用于和后端Fast API聊天接口交互
+- open_manus
+  - app
+    - agent
+      - __init__.py
+      - base.py
+      - browser.py
+      - manus.py
+      - mcp.py
+      - react.py
+      - swe.py
+      - toolcall.py
+    - flow
+      - __init__.py
+      - base.py
+      - flow_factory.py
+      - planning.py
+    - mcp
+      - __init__.py
+      - server.py
+    - prompt
+      - __init__.py
+      - browser.py
+      - cot.py
+      - manus.py
+      - mcp.py
+      - planning.py
+      - swe.py
+      - toolcall.py
+    - sandbox
+      - __init__.py
+      - client.py
+      - core
+        - exceptions.py 
+        - manager.py
+        - sandbox.py
+        - terminal.py
+    - tool
+      - __init__.py
+      - base.py
+      - bash.py
+      - browser_use_tool.py
+      - create_chat_completion.py
+      - deep_research.py
+      - file_operators.py
+      - mcp.py
+      - planning.py
+      - python_execute.py
+      - str_replace_editor.py
+      - terminate.py
+      - tool_collection.py
+      - web_search.py
+      - search
+        - __init__.py
+        - baidu_search.py
+        - base.py
+        - bing_search.py
+        - duckduckgo_search.py
+        - google_search.py 
+    - __init__.py
+    - bedrock.py
+    - config.py
+    - exceptions.py
+    - llm.py
+    - logger.py
+    - schema.py
+  - config
+    - config.toml
+  - examples
+    - benchmarks
+    - use_case
+  - logs
+  - tests
+    - sandbox
+      - test_client.py 
+      - test_docker_terminal.py
+      - test_sandbox_manager.py
+      - test_sandbox.py
+  - workspace
+    - example.txt
+  - main.py
+  - run_flow.py
+  - run_mcp_server.py
+  - run_mcp.py
+  - setup.py
+```
