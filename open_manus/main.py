@@ -1,7 +1,8 @@
+
 import asyncio
 
-from app.agent.manus import Manus
-from app.logger import logger
+from open_manus.app.agent.manus import Manus
+from open_manus.app.logger import logger
 
  
 async def main():
@@ -24,3 +25,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+

@@ -4,14 +4,15 @@
 
 ### 原内核部分
 
+请在根目录下运行程序，以防止找不到文件
+
 1、启动FastAPI后端：
 
 首先进入wencfo conda env
 
 然后启动：
 ```bash
-cd backend
-uvicorn main:app --host 127.0.0.1 --port 8000
+uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ```
 
 2、启动前端页面：

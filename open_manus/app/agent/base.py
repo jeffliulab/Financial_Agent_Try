@@ -4,10 +4,11 @@ from typing import List, Optional
 
 from pydantic import BaseModel, Field, model_validator
 
-from app.llm import LLM
-from app.logger import logger
-from app.sandbox.client import SANDBOX_CLIENT
-from app.schema import ROLE_TYPE, AgentState, Memory, Message
+from open_manus.app.llm import LLM
+from open_manus.app.logger import logger
+from open_manus.app.sandbox.client import SANDBOX_CLIENT
+from open_manus.app.schema import ROLE_TYPE, AgentState, Memory, Message
+
 
 
 class BaseAgent(BaseModel, ABC):

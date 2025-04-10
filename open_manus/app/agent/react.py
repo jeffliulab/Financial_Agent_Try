@@ -3,9 +3,10 @@ from typing import Optional
 
 from pydantic import Field
 
-from app.agent.base import BaseAgent
-from app.llm import LLM
-from app.schema import AgentState, Memory
+from open_manus.app.agent.base import BaseAgent
+from open_manus.app.llm import LLM
+from open_manus.app.schema import AgentState, Memory
+
 
 
 class ReActAgent(BaseAgent, ABC):

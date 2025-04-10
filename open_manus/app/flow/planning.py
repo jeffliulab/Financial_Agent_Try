@@ -5,12 +5,12 @@ from typing import Dict, List, Optional, Union
 
 from pydantic import Field
 
-from app.agent.base import BaseAgent
-from app.flow.base import BaseFlow
-from app.llm import LLM
-from app.logger import logger
-from app.schema import AgentState, Message, ToolChoice
-from app.tool import PlanningTool
+from open_manus.app.agent.base import BaseAgent
+from open_manus.app.flow.base import BaseFlow
+from open_manus.app.llm import LLM
+from open_manus.app.logger import logger
+from open_manus.app.schema import AgentState, Message, ToolChoice
+from open_manus.app.tool import PlanningTool
 
 
 class PlanStepStatus(str, Enum):

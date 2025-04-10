@@ -4,11 +4,11 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any, DefaultDict, List, Literal, Optional, get_args
 
-from app.config import config
-from app.exceptions import ToolError
-from app.tool import BaseTool
-from app.tool.base import CLIResult, ToolResult
-from app.tool.file_operators import (
+from open_manus.app.config import config
+from open_manus.app.exceptions import ToolError
+from open_manus.app.tool import BaseTool
+from open_manus.app.tool.base import CLIResult, ToolResult
+from open_manus.app.tool.file_operators import (
     FileOperator,
     LocalFileOperator,
     PathLike,

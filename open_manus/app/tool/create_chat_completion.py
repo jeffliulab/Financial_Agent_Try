@@ -2,7 +2,7 @@ from typing import Any, List, Optional, Type, Union, get_args, get_origin
 
 from pydantic import BaseModel, Field
 
-from app.tool import BaseTool
+from open_manus.app.tool import BaseTool
 
 
 class CreateChatCompletion(BaseTool):

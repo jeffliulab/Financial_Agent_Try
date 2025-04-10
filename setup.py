@@ -5,16 +5,17 @@ with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setup(
-    name="openmanus",
+    name="wencfo",
     version="0.1.0",
-    author="mannaandpoem and OpenManus Team",
-    author_email="mannaandpoem@gmail.com",
-    description="A versatile agent that can solve various tasks using multiple tools",
+    author="Jeff Liu and LogicGate AI Lab Development Team",
+    author_email="jeff.pang.liu@gmail.com",
+    description="WenCFO: An integrated system with a professional CFO assistant (backend), a multi-agent module (open_manus), and a frontend interface (www).",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/mannaandpoem/OpenManus",
+    url="https://github.com/jeffliulab/wencfo",  
     packages=find_packages(),
     install_requires=[
+        "fastapi", # backend requires
         "pydantic~=2.10.4",
         "openai>=1.58.1,<1.67.0",
         "tenacity~=9.0.0",
@@ -43,7 +44,7 @@ setup(
     python_requires=">=3.12",
     entry_points={
         "console_scripts": [
-            "openmanus=main:main",
+            "openmanus=open_manus.main:main",
         ],
     },
 )

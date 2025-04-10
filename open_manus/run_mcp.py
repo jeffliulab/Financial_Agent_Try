@@ -3,9 +3,9 @@ import argparse
 import asyncio
 import sys
 
-from app.agent.mcp import MCPAgent
-from app.config import config
-from app.logger import logger
+from open_manus.app.agent.mcp import MCPAgent
+from open_manus.app.config import config
+from open_manus.app.logger import logger
 
 
 class MCPRunner:

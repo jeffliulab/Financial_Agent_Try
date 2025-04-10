@@ -2,14 +2,14 @@ from typing import Optional
 
 from pydantic import Field, model_validator
 
-from app.agent.browser import BrowserContextHelper
-from app.agent.toolcall import ToolCallAgent
-from app.config import config
-from app.prompt.manus import NEXT_STEP_PROMPT, SYSTEM_PROMPT
-from app.tool import Terminate, ToolCollection
-from app.tool.browser_use_tool import BrowserUseTool
-from app.tool.python_execute import PythonExecute
-from app.tool.str_replace_editor import StrReplaceEditor
+from open_manus.app.agent.browser import BrowserContextHelper
+from open_manus.app.agent.toolcall import ToolCallAgent
+from open_manus.app.config import config
+from open_manus.app.prompt.manus import NEXT_STEP_PROMPT, SYSTEM_PROMPT
+from open_manus.app.tool import Terminate, ToolCollection
+from open_manus.app.tool.browser_use_tool import BrowserUseTool
+from open_manus.app.tool.python_execute import PythonExecute
+from open_manus.app.tool.str_replace_editor import StrReplaceEditor
  
 
 class Manus(ToolCallAgent):

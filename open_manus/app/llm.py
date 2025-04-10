@@ -18,11 +18,11 @@ from tenacity import (
     wait_random_exponential,
 )
 
-from app.bedrock import BedrockClient
-from app.config import LLMSettings, config
-from app.exceptions import TokenLimitExceeded
-from app.logger import logger  # Assuming a logger is set up in your app
-from app.schema import (
+from open_manus.app.bedrock import BedrockClient
+from open_manus.app.config import LLMSettings, config
+from open_manus.app.exceptions import TokenLimitExceeded
+from open_manus.app.logger import logger  # Assuming a logger is set up in your app
+from open_manus.app.schema import (
     ROLE_VALUES,
     TOOL_CHOICE_TYPE,
     TOOL_CHOICE_VALUES,

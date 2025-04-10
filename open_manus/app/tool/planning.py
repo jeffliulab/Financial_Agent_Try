@@ -1,8 +1,8 @@
 # tool/planning.py
 from typing import Dict, List, Literal, Optional
 
-from app.exceptions import ToolError
-from app.tool.base import BaseTool, ToolResult
+from open_manus.app.exceptions import ToolError
+from open_manus.app.tool.base import BaseTool, ToolResult
 
 
 _PLANNING_TOOL_DESCRIPTION = """

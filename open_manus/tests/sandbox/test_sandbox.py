@@ -1,7 +1,7 @@
 import pytest
 import pytest_asyncio
 
-from app.sandbox.core.sandbox import DockerSandbox, SandboxSettings
+from open_manus.app.sandbox.core.sandbox import DockerSandbox, SandboxSettings
 
 
 @pytest.fixture(scope="module")

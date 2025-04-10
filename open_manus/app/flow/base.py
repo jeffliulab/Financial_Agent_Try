@@ -3,7 +3,7 @@ from typing import Dict, List, Optional, Union
 
 from pydantic import BaseModel
 
-from app.agent.base import BaseAgent
+from open_manus.app.agent.base import BaseAgent
 
 
 class BaseFlow(BaseModel, ABC):

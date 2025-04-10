@@ -1,6 +1,6 @@
 # coding: utf-8
 # A shortcut to launch OpenManus MCP server, where its introduction also solves other import issues.
-from app.mcp.server import MCPServer, parse_args
+from open_manus.app.mcp.server import MCPServer, parse_args
 
 
 if __name__ == "__main__":

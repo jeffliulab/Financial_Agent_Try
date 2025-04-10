@@ -3,8 +3,8 @@ from typing import List, Optional, Tuple
 import requests
 from bs4 import BeautifulSoup
 
-from app.logger import logger
-from app.tool.search.base import SearchItem, WebSearchEngine
+from open_manus.app.logger import logger
+from open_manus.app.tool.search.base import SearchItem, WebSearchEngine
 
 
 ABSTRACT_MAX_LENGTH = 300
