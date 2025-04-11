@@ -390,6 +390,74 @@ class LLM:
             OpenAIError: If API call fails after retries
             Exception: For unexpected errors
         """
+        ################################################
+        """
+        Ask the language model a question and receive a response.
+        向大语言模型（LLM）发送消息，获取生成的回复。
+
+        This function sends a list of formatted messages to the LLM (e.g. OpenAI, Claude),
+        optionally prepending system messages, and returns the completion text.
+        It supports streaming and token usage tracking.
+        此方法支持将格式化的消息列表发送给 LLM（如 OpenAI、Claude 等），
+        可选地加入系统消息，并返回完整的回复内容。
+        同时支持流式响应与 token 使用统计。
+
+        Args 参数说明:
+            messages (List[dict | Message]):
+                A list of message objects in OpenAI chat format. Each item should be either:
+                - a dict with at least: {"role": "user" | "assistant" | "system", "content": str}
+                - or a Message instance (defined in app.schema.Message)
+                消息列表，格式必须符合 OpenAI Chat 的标准格式，可以是字典或 Message 实例。
+                每条消息需包含至少 "role" 和 "content" 两个字段。
+
+                Example 示例:
+                [
+                    {"role": "system", "content": "You are a helpful assistant."},
+                    {"role": "user", "content": "What is GDP?"}
+                ]
+
+            system_msgs (List[dict | Message], optional):
+                Optional system messages to prepend at the beginning of the conversation.
+                可选系统消息，会被插入在用户消息之前。用于设定角色、规则、上下文等。
+
+            stream (bool): 
+                Whether to stream the response token-by-token. Defaults to True.
+                是否启用流式返回（逐 token 输出），默认启用。
+
+            temperature (float, optional): 
+                Sampling temperature for generation. Overrides default model config if provided.
+                设置生成的“随机程度”（温度值）。如不传则使用模型默认配置。
+
+        Returns 返回值:
+            str: The generated completion text from the LLM.
+            返回生成的完整文本字符串。
+
+        Raises 异常:
+            TokenLimitExceeded: If input token count exceeds the configured limit.
+            如果输入消息总 token 数超过限制，抛出该异常。
+
+            ValueError: If message format is invalid or response is empty.
+            消息格式错误，或 LLM 返回空响应时抛出。
+
+            OpenAIError: If the OpenAI API raises an error.
+            OpenAI 接口错误（如认证失败、速率限制等）。
+
+            Exception: Other unexpected internal errors.
+            其他未知异常。
+
+        Example usage 用法示例:
+            >>> prompt = "Tell me the difference between AI and ML."
+            >>> messages = [{"role": "user", "content": prompt}]
+            >>> output = await llm.ask(messages)
+            >>> print(output)
+
+        Notes 备注:
+            - Use `Message.user_message(...)` or standard dicts to build the `messages` list.
+              可使用 `Message.user_message(...)` 或标准字典构建消息。
+            - If passing a plain string prompt, wrap it like this:
+              如果是字符串提示词，需包装为：
+              [{"role": "user", "content": prompt}]
+        """
         try:
             # Check if the model supports images
             supports_images = self.model in MULTIMODAL_MODELS

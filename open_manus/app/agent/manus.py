@@ -10,7 +10,11 @@ from open_manus.app.tool import Terminate, ToolCollection
 from open_manus.app.tool.browser_use_tool import BrowserUseTool
 from open_manus.app.tool.python_execute import PythonExecute
 from open_manus.app.tool.str_replace_editor import StrReplaceEditor
- 
+
+# 添加更多的工具
+from open_manus.app.tool.tool_download_file import DownloadFile
+from open_manus.app.tool.analyze_pdf_file import Analyze_PDF_File
+
 
 class Manus(ToolCallAgent):
     """A versatile general-purpose agent."""
@@ -27,9 +31,12 @@ class Manus(ToolCallAgent):
     max_steps: int = 20
 
     # Add general-purpose tools to the tool collection
+    # 在这里添加工具到 TOOL COLLECTION 工具集中
     available_tools: ToolCollection = Field(
         default_factory=lambda: ToolCollection(
-            PythonExecute(), BrowserUseTool(), StrReplaceEditor(), Terminate()
+            PythonExecute(), BrowserUseTool(), StrReplaceEditor(), Terminate(), 
+            DownloadFile(),
+            Analyze_PDF_File()
         )
     )
 

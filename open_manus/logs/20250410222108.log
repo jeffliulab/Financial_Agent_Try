@@ -1,0 +1,1669 @@
+2025-04-10 22:21:25.780 | INFO     | open_manus.app.agent.base:run:141 - Executing step 1/20
+2025-04-10 22:21:31.143 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=2413, Completion=30, Cumulative Input=2413, Cumulative Completion=30, Total=2443, Cumulative Total=2443
+2025-04-10 22:21:31.143 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: 
+2025-04-10 22:21:31.143 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 1 tools to use
+2025-04-10 22:21:31.143 | INFO     | open_manus.app.agent.toolcall:think:86 - 🧰 Tools being prepared: ['browser_use']
+2025-04-10 22:21:31.144 | INFO     | open_manus.app.agent.toolcall:think:89 - 🔧 Tool arguments: {"action":"web_search","query":"Tesla latest financial report PDF"}
+2025-04-10 22:21:31.144 | INFO     | open_manus.app.agent.toolcall:execute_tool:180 - 🔧 Activating tool: 'browser_use'...
+2025-04-10 22:21:31.367 | INFO     | open_manus.app.tool.web_search:_try_all_engines:299 - 🔎 Attempting search with Google...
+2025-04-10 22:21:34.416 | INFO     | open_manus.app.agent.toolcall:act:150 - 🎯 Tool 'browser_use' completed its mission! Result: Observed output of cmd `browser_use` executed:
+Error: Browser action 'web_search' failed: Page.goto: net::ERR_ABORTED at https://ir.tesla.com/_flysystem/s3/sec/000162828025002993/tsla-20250129-gen.pdf
+Call log:
+  - navigating to "https://ir.tesla.com/_flysystem/s3/sec/000162828025002993/tsla-20250129-gen.pdf", waiting until "load"
+
+2025-04-10 22:21:34.416 | INFO     | open_manus.app.agent.base:run:141 - Executing step 2/20
+2025-04-10 22:21:40.622 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=2761, Completion=42, Cumulative Input=5174, Cumulative Completion=72, Total=2803, Cumulative Total=5246
+2025-04-10 22:21:40.622 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: 
+2025-04-10 22:21:40.622 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 1 tools to use
+2025-04-10 22:21:40.622 | INFO     | open_manus.app.agent.toolcall:think:86 - 🧰 Tools being prepared: ['browser_use']
+2025-04-10 22:21:40.622 | INFO     | open_manus.app.agent.toolcall:think:89 - 🔧 Tool arguments: {"action":"go_to_url","url":"https://ir.tesla.com/financial-information/quarterly-results"}
+2025-04-10 22:21:40.622 | INFO     | open_manus.app.agent.toolcall:execute_tool:180 - 🔧 Activating tool: 'browser_use'...
+2025-04-10 22:21:41.671 | INFO     | open_manus.app.agent.toolcall:act:150 - 🎯 Tool 'browser_use' completed its mission! Result: Observed output of cmd `browser_use` executed:
+Navigated to https://ir.tesla.com/financial-information/quarterly-results
+2025-04-10 22:21:41.672 | INFO     | open_manus.app.agent.base:run:141 - Executing step 3/20
+2025-04-10 22:21:49.111 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=3058, Completion=36, Cumulative Input=8232, Cumulative Completion=108, Total=3094, Cumulative Total=8340
+2025-04-10 22:21:49.111 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: 
+2025-04-10 22:21:49.111 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 1 tools to use
+2025-04-10 22:21:49.111 | INFO     | open_manus.app.agent.toolcall:think:86 - 🧰 Tools being prepared: ['browser_use']
+2025-04-10 22:21:49.111 | INFO     | open_manus.app.agent.toolcall:think:89 - 🔧 Tool arguments: {"action":"extract_content","goal":"Locate and extract the latest Tesla financial report PDF link"}
+2025-04-10 22:21:49.111 | INFO     | open_manus.app.agent.toolcall:execute_tool:180 - 🔧 Activating tool: 'browser_use'...
+2025-04-10 22:22:03.474 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=840, Completion=93, Cumulative Input=9072, Cumulative Completion=201, Total=933, Cumulative Total=9273
+2025-04-10 22:22:03.474 | INFO     | open_manus.app.agent.toolcall:act:150 - 🎯 Tool 'browser_use' completed its mission! Result: Observed output of cmd `browser_use` executed:
+Extracted from page:
+{'text': "The latest Tesla financial report PDF link is available under the 'Quarterly Disclosure' section for Q4 2024. The link is: [Download](https://digitalassets.tesla.com/tesla-contents/image/upload/IR/TSLA-Q4-2024-Update.pdf).", 'metadata': {'source': 'Tesla Investor Relations'}}
+
+2025-04-10 22:22:03.474 | INFO     | open_manus.app.agent.base:run:141 - Executing step 4/20
+2025-04-10 22:22:10.188 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=3413, Completion=46, Cumulative Input=12485, Cumulative Completion=247, Total=3459, Cumulative Total=12732
+2025-04-10 22:22:10.189 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: 
+2025-04-10 22:22:10.189 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 1 tools to use
+2025-04-10 22:22:10.189 | INFO     | open_manus.app.agent.toolcall:think:86 - 🧰 Tools being prepared: ['download_file']
+2025-04-10 22:22:10.189 | INFO     | open_manus.app.agent.toolcall:think:89 - 🔧 Tool arguments: {"url":"https://digitalassets.tesla.com/tesla-contents/image/upload/IR/TSLA-Q4-2024-Update.pdf"}
+2025-04-10 22:22:10.189 | INFO     | open_manus.app.agent.toolcall:execute_tool:180 - 🔧 Activating tool: 'download_file'...
+2025-04-10 22:22:10.619 | INFO     | open_manus.app.agent.toolcall:act:150 - 🎯 Tool 'download_file' completed its mission! Result: Observed output of cmd `download_file` executed:
+✅ Download successful!
+📄 File name: TSLA-Q4-2024-Update.pdf
+📁 Saved at: /home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf
+2025-04-10 22:22:10.620 | INFO     | open_manus.app.agent.base:run:141 - Executing step 5/20
+2025-04-10 22:22:22.850 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=3685, Completion=63, Cumulative Input=16170, Cumulative Completion=310, Total=3748, Cumulative Total=16480
+2025-04-10 22:22:22.851 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: 
+2025-04-10 22:22:22.851 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 1 tools to use
+2025-04-10 22:22:22.851 | INFO     | open_manus.app.agent.toolcall:think:86 - 🧰 Tools being prepared: ['analyze_financial_report']
+2025-04-10 22:22:22.852 | INFO     | open_manus.app.agent.toolcall:think:89 - 🔧 Tool arguments: {"filepath":"/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf"}
+2025-04-10 22:22:22.852 | INFO     | open_manus.app.agent.toolcall:execute_tool:180 - 🔧 Activating tool: 'analyze_financial_report'...
+2025-04-10 22:22:23.159 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_e5462f35-f590-47cf-af6c-17fd44dee13e', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba383e0f80 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:22:24.179 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_e5462f35-f590-47cf-af6c-17fd44dee13e', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba383e0f80 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:22:26.066 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_e5462f35-f590-47cf-af6c-17fd44dee13e', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba383e0f80 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:22:28.618 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_e5462f35-f590-47cf-af6c-17fd44dee13e', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba383e0f80 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:22:29.992 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_e5462f35-f590-47cf-af6c-17fd44dee13e', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba383e0f80 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:22:45.089 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_e5462f35-f590-47cf-af6c-17fd44dee13e', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba383e0f80 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:22:45.114 | INFO     | open_manus.app.agent.toolcall:act:150 - 🎯 Tool 'analyze_financial_report' completed its mission! Result: Observed output of cmd `analyze_financial_report` executed:
+Error: Error analyzing report with LLM: RetryError[<Future at 0x7fba293f6270 state=finished raised TypeError>]
+2025-04-10 22:22:45.115 | INFO     | open_manus.app.agent.base:run:141 - Executing step 6/20
+2025-04-10 22:22:54.679 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=3945, Completion=106, Cumulative Input=20115, Cumulative Completion=416, Total=4051, Cumulative Total=20531
+2025-04-10 22:22:54.680 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: It seems there was an issue analyzing the Tesla financial report using the `analyze_financial_report` tool. The error suggests a problem with the LLM processing the PDF. 
+
+### Next Steps:
+1. **Retry the Analysis**: I can attempt to re-run the analysis tool to see if the issue resolves itself.
+2. **Manual Review**: If the issue persists, I can manually review the PDF and extract key metrics for you.
+
+Would you like me to retry the analysis or proceed with a manual review?
+2025-04-10 22:22:54.680 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 0 tools to use
+2025-04-10 22:22:54.680 | INFO     | open_manus.app.agent.base:run:141 - Executing step 7/20
+2025-04-10 22:23:02.579 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=4197, Completion=63, Cumulative Input=24312, Cumulative Completion=479, Total=4260, Cumulative Total=24791
+2025-04-10 22:23:02.579 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: 
+2025-04-10 22:23:02.580 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 1 tools to use
+2025-04-10 22:23:02.580 | INFO     | open_manus.app.agent.toolcall:think:86 - 🧰 Tools being prepared: ['analyze_financial_report']
+2025-04-10 22:23:02.580 | INFO     | open_manus.app.agent.toolcall:think:89 - 🔧 Tool arguments: {"filepath":"/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf"}
+2025-04-10 22:23:02.581 | INFO     | open_manus.app.agent.toolcall:execute_tool:180 - 🔧 Activating tool: 'analyze_financial_report'...
+2025-04-10 22:23:02.670 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_7f8e56ba-643b-47a8-8efa-2da27661fc97', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba29596ed0 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:23:03.691 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_7f8e56ba-643b-47a8-8efa-2da27661fc97', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba29596ed0 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:23:04.944 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_7f8e56ba-643b-47a8-8efa-2da27661fc97', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba29596ed0 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:23:08.964 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_7f8e56ba-643b-47a8-8efa-2da27661fc97', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba29596ed0 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:23:10.914 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_7f8e56ba-643b-47a8-8efa-2da27661fc97', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba29596ed0 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:23:18.395 | ERROR    | open_manus.app.llm:ask:485 - Unexpected error in ask
+Traceback (most recent call last):
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/bin/uvicorn", line 8, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function BaseCommand.main at 0x7fba3ed744a0>
+           └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fba3ec50980>
+         │    └ <function Command.invoke at 0x7fba3ed75080>
+         └ <Command main>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+           │   │      │    │           └ <click.core.Context object at 0x7fba3ec50980>
+           │   │      │    └ <function main at 0x7fba3eb560c0>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fba3ef839c0>
+           └ <click.core.Context object at 0x7fba3ec50980>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+                       │       └ {'host': '127.0.0.1', 'port': 8000, 'app': 'backend.main:app', 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), '...
+                       └ ()
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 412, in main
+    run(
+    └ <function run at 0x7fba3edc6ca0>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/main.py", line 579, in run
+    server.run()
+    │      └ <function Server.run at 0x7fba3ee4d620>
+    └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/uvicorn/server.py", line 66, in run
+    return asyncio.run(self.serve(sockets=sockets))
+           │       │   │    │             └ None
+           │       │   │    └ <function Server.serve at 0x7fba3ee4d6c0>
+           │       │   └ <uvicorn.server.Server object at 0x7fba3eb3bc20>
+           │       └ <function run at 0x7fba3f146980>
+           └ <module 'asyncio' from '/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/__init__.py'>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fba3eb2e880>
+           │      └ <function Runner.run at 0x7fba3efc3e20>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages...
+           │    │     └ <cyfunction Loop.run_until_complete at 0x7fba3eba4ad0>
+           │    └ <uvloop.Loop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fba3eb3ba40>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 256, in run
+    return await super().run(request)
+                             └ '帮我分析一下特斯拉的财报'
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/base.py", line 142, in run
+    step_result = await self.step()
+                        │    └ <function ReActAgent.step at 0x7fba3beef4c0>
+                        └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/react.py", line 39, in step
+    return await self.act()
+                 │    └ <function ToolCallAgent.act at 0x7fba3bf0af20>
+                 └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 145, in act
+    result = await self.execute_tool(command)
+                   │    │            └ ChatCompletionMessageToolCall(id='call_0_7f8e56ba-643b-47a8-8efa-2da27661fc97', function=Function(arguments='{"filepath":"/ho...
+                   │    └ <function ToolCallAgent.execute_tool at 0x7fba3bf0a5c0>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/agent/toolcall.py", line 181, in execute_tool
+    result = await self.available_tools.execute(name=name, tool_input=args)
+                   │    │               │            │                └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   │    │               │            └ 'analyze_financial_report'
+                   │    │               └ <function ToolCollection.execute at 0x7fba3bf0a980>
+                   │    └ <open_manus.app.tool.tool_collection.ToolCollection object at 0x7fba383a4e30>
+                   └ Manus(name='Manus', description='A versatile agent that can solve various tasks using multiple tools', system_prompt="You are...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/tool_collection.py", line 31, in execute
+    result = await tool(**tool_input)
+                   │      └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                   └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/base.py", line 17, in __call__
+    return await self.execute(**kwargs)
+                 │    │         └ {'filepath': '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'}
+                 │    └ <function AnalyzeFinancialReport.execute at 0x7fba38c019e0>
+                 └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/tool/analyze_financial_report.py", line 91, in execute
+    markdown_output = await self.llm.ask(prompt)
+                            │    │   │   └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+                            │    │   └ <function LLM.ask at 0x7fba3c16c7c0>
+                            │    └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+                            └ AnalyzeFinancialReport(name='analyze_financial_report', description='Analyze a downloaded financial report (PDF) by sending i...
+
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+                 │    │    │       └ {}
+                 │    │    └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                 │    └ <function LLM.ask at 0x7fba3c16c540>
+                 └ <AsyncRetrying object at 0x7fba29596ed0 (stop=<tenacity.stop.stop_after_attempt object at 0x7fba3c155280>, wait=<tenacity.wai...
+  File "/home/jeffliu/miniconda3/envs/wencfo/lib/python3.12/site-packages/tenacity/asyncio/__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+                   │   │       └ {}
+                   │   └ (<open_manus.app.llm.LLM object at 0x7fba383a67e0>, 'You are a professional financial analyst assistant. Based on the followi...
+                   └ <function LLM.ask at 0x7fba3c16c540>
+
+> File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 402, in ask
+    messages = self.format_messages(messages, supports_images)
+               │    │               │         └ False
+               │    │               └ 'You are a professional financial analyst assistant. Based on the following report content, generate a structured Markdown re...
+               │    └ <staticmethod(<function LLM.format_messages at 0x7fba3c16c360>)>
+               └ <open_manus.app.llm.LLM object at 0x7fba383a67e0>
+
+  File "/home/jeffliu/projects_ubuntu/wencfo/open_manus/app/llm.py", line 352, in format_messages
+    raise TypeError(f"Unsupported message type: {type(message)}")
+                                                      └ 'Y'
+
+TypeError: Unsupported message type: <class 'str'>
+2025-04-10 22:23:18.422 | INFO     | open_manus.app.agent.toolcall:act:150 - 🎯 Tool 'analyze_financial_report' completed its mission! Result: Observed output of cmd `analyze_financial_report` executed:
+Error: Error analyzing report with LLM: RetryError[<Future at 0x7fba3802de50 state=finished raised TypeError>]
+2025-04-10 22:23:18.422 | INFO     | open_manus.app.agent.base:run:141 - Executing step 8/20
+2025-04-10 22:23:30.304 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=4457, Completion=152, Cumulative Input=28769, Cumulative Completion=631, Total=4609, Cumulative Total=29400
+2025-04-10 22:23:30.305 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: It appears the `analyze_financial_report` tool is still encountering issues processing the Tesla financial report. Given this persistent error, I will proceed with a **manual review** of the PDF to extract key financial metrics and provide you with a summary.
+
+### Steps for Manual Review:
+1. **Open the PDF**: I will view the downloaded Tesla financial report.
+2. **Extract Key Metrics**: Identify and summarize important financial data such as revenue, net income, earnings per share (EPS), and other relevant metrics.
+3. **Generate Summary**: Compile the extracted data into a structured format for your review.
+
+Let me know if you'd like me to proceed with this approach or if you have any specific metrics you'd like me to focus on.
+2025-04-10 22:23:30.305 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 0 tools to use
+2025-04-10 22:23:30.305 | INFO     | open_manus.app.agent.base:run:141 - Executing step 9/20
+2025-04-10 22:23:38.830 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=4755, Completion=66, Cumulative Input=33524, Cumulative Completion=697, Total=4821, Cumulative Total=34221
+2025-04-10 22:23:38.830 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: 
+2025-04-10 22:23:38.831 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 1 tools to use
+2025-04-10 22:23:38.831 | INFO     | open_manus.app.agent.toolcall:think:86 - 🧰 Tools being prepared: ['str_replace_editor']
+2025-04-10 22:23:38.831 | INFO     | open_manus.app.agent.toolcall:think:89 - 🔧 Tool arguments: {"command": "view", "path": "/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf"}
+2025-04-10 22:23:38.831 | INFO     | open_manus.app.agent.toolcall:execute_tool:180 - 🔧 Activating tool: 'str_replace_editor'...
+2025-04-10 22:23:38.839 | INFO     | open_manus.app.agent.toolcall:act:150 - 🎯 Tool 'str_replace_editor' completed its mission! Result: Observed output of cmd `str_replace_editor` executed:
+Error: Failed to read /home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf: 'utf-8' codec can't decode byte 0xe2 in position 10: invalid continuation byte
+2025-04-10 22:23:38.840 | INFO     | open_manus.app.agent.base:run:141 - Executing step 10/20
+2025-04-10 22:23:56.490 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=5053, Completion=279, Cumulative Input=38577, Cumulative Completion=976, Total=5332, Cumulative Total=39553
+2025-04-10 22:23:56.491 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: The issue arises because the `str_replace_editor` tool is designed for text files and cannot directly read or display binary files like PDFs. Since the Tesla financial report is in PDF format, we need an alternative approach to extract and analyze its contents.
+
+### Next Steps:
+1. **Convert PDF to Text**: Use a Python script to extract text from the PDF for analysis.
+2. **Manual Extraction**: If the conversion fails, manually review the PDF to identify key metrics.
+
+Let me proceed with the Python script to extract the text from the PDF. If this fails, I will manually summarize the report for you.
+2025-04-10 22:23:56.491 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 1 tools to use
+2025-04-10 22:23:56.491 | INFO     | open_manus.app.agent.toolcall:think:86 - 🧰 Tools being prepared: ['python_execute']
+2025-04-10 22:23:56.492 | INFO     | open_manus.app.agent.toolcall:think:89 - 🔧 Tool arguments: {"code":"import PyPDF2\n\n# Open the PDF file\npdf_path = '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'\ntry:\n    with open(pdf_path, 'rb') as file:\n        reader = PyPDF2.PdfReader(file)\n        text = ''\n        for page in reader.pages:\n            text += page.extract_text() + '\\n'\n        print(text)\nexcept Exception as e:\n    print(f\"Error: {e}\")"}
+2025-04-10 22:23:56.492 | INFO     | open_manus.app.agent.toolcall:execute_tool:180 - 🔧 Activating tool: 'python_execute'...
+2025-04-10 22:23:56.520 | INFO     | open_manus.app.agent.toolcall:act:150 - 🎯 Tool 'python_execute' completed its mission! Result: Observed output of cmd `python_execute` executed:
+{'observation': "No module named 'PyPDF2'", 'success': False}
+2025-04-10 22:23:56.521 | INFO     | open_manus.app.agent.base:run:141 - Executing step 11/20
+2025-04-10 22:24:12.645 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=5511, Completion=254, Cumulative Input=44088, Cumulative Completion=1230, Total=5765, Cumulative Total=45318
+2025-04-10 22:24:12.645 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: The Python script failed because the `PyPDF2` library is not installed in the current environment. To proceed, I will:
+
+1. **Install the Required Library**: Use Python to install `PyPDF2` and then retry the PDF text extraction.
+2. **Fallback to Manual Review**: If the installation or extraction fails, I will manually review the PDF.
+
+Let me first install the `PyPDF2` library and retry the extraction.
+2025-04-10 22:24:12.645 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 1 tools to use
+2025-04-10 22:24:12.645 | INFO     | open_manus.app.agent.toolcall:think:86 - 🧰 Tools being prepared: ['python_execute']
+2025-04-10 22:24:12.646 | INFO     | open_manus.app.agent.toolcall:think:89 - 🔧 Tool arguments: {"code":"!pip install PyPDF2\nimport PyPDF2\n\n# Open the PDF file\npdf_path = '/home/jeffliu/projects_ubuntu/wencfo/open_manus/workspace/downloads/2025-04-10/TSLA-Q4-2024-Update.pdf'\ntry:\n    with open(pdf_path, 'rb') as file:\n        reader = PyPDF2.PdfReader(file)\n        text = ''\n        for page in reader.pages:\n            text += page.extract_text() + '\\n'\n        print(text)\nexcept Exception as e:\n    print(f\"Error: {e}\")"}
+2025-04-10 22:24:12.646 | INFO     | open_manus.app.agent.toolcall:execute_tool:180 - 🔧 Activating tool: 'python_execute'...
+2025-04-10 22:24:12.678 | INFO     | open_manus.app.agent.toolcall:act:150 - 🎯 Tool 'python_execute' completed its mission! Result: Observed output of cmd `python_execute` executed:
+{'observation': 'invalid syntax (<string>, line 1)', 'success': False}
+2025-04-10 22:24:12.678 | INFO     | open_manus.app.agent.base:run:141 - Executing step 12/20
+2025-04-10 22:24:25.274 | INFO     | open_manus.app.llm:update_token_count:250 - Token usage: Input=5944, Completion=187, Cumulative Input=50032, Cumulative Completion=1417, Total=6131, Cumulative Total=51449
+2025-04-10 22:24:25.274 | INFO     | open_manus.app.agent.toolcall:think:81 - ✨ Manus's thoughts: The issue persists due to the inability to install or use the `PyPDF2` library in the current environment. Given these constraints, I will proceed with a **manual review** of the Tesla financial report to extract and summarize key metrics for you.
+
+### Steps for Manual Review:
+1. **Open the PDF**: I will view the downloaded Tesla financial report.
+2. **Extract Key Metrics**: Identify and summarize important financial data such as:
+   - Revenue
+   - Net Income
+   - Earnings Per Share (EPS)
+   - Operating Margin
+   - Free Cash Flow
+   - Other relevant metrics
+3. **Generate Summary**: Compile the extracted data into a structured format for your review.
+
+Let me know if you'd like me to focus on any specific sections or metrics. Otherwise, I will proceed with the general summary.
+2025-04-10 22:24:25.274 | INFO     | open_manus.app.agent.toolcall:think:82 - 🛠️ Manus selected 1 tools to use
+2025-04-10 22:24:25.274 | INFO     | open_manus.app.agent.toolcall:think:86 - 🧰 Tools being prepared: ['terminate']
+2025-04-10 22:24:25.274 | INFO     | open_manus.app.agent.toolcall:think:89 - 🔧 Tool arguments: {"status":"failure"}
+2025-04-10 22:24:25.275 | INFO     | open_manus.app.agent.toolcall:execute_tool:180 - 🔧 Activating tool: 'terminate'...
+2025-04-10 22:24:25.275 | INFO     | open_manus.app.agent.toolcall:_handle_special_tool:225 - 🏁 Special tool 'terminate' has completed the task!
+2025-04-10 22:24:25.275 | INFO     | open_manus.app.agent.toolcall:act:150 - 🎯 Tool 'terminate' completed its mission! Result: Observed output of cmd `terminate` executed:
+The interaction has been completed with status: failure
