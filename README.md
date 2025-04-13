@@ -22,7 +22,7 @@ uvicorn backend.main:app --host 127.0.0.1 --port 8000
 
 ```bash
 ### Run OpenManus
-python main.py
+python -m open_manus.main
 
 ### MCP tool version, run:
 python run_mcp.py

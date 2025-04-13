@@ -42,7 +42,7 @@ class Analyze_PDF_File(BaseTool):
 
     def get_workspace_path(self, filename: str) -> Path:
         script_dir = Path(__file__).resolve().parent
-        open_manus_dir = script_dir.parents[2]  # -> open_manus/
+        open_manus_dir = script_dir.parents[1]  # -> open_manus/
         workspace_dir = open_manus_dir / "workspace"
         workspace_dir.mkdir(parents=True, exist_ok=True)
         return workspace_dir / filename
