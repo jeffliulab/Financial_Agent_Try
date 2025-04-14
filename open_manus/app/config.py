@@ -6,12 +6,24 @@ from typing import Dict, List, Optional
 from pydantic import BaseModel, Field
 
 
+
+# PROJECT ROOT IS MANUS ROOT
 def get_project_root() -> Path:
-    """Get the project root directory"""
+    """Get the project root directory
+    THIS IS THE OPEN_MANUS SUB-PROJECT DIRECTORY"""
     return Path(__file__).resolve().parent.parent
+
+# REAL PROJECT ROOT IS THE WENCFO PROJECT ROOT
+def get_real_project_root():
+    """
+    Get the real project root
+    """
+    return Path(__file__).resolve().parent.parent.parent
+
 
 
 PROJECT_ROOT = get_project_root()
+REAL_PROJECT_ROOT = get_real_project_root()
 WORKSPACE_ROOT = PROJECT_ROOT / "workspace"
 
 
@@ -145,11 +157,11 @@ class Config:
 
     @staticmethod
     def _get_config_path() -> Path:
-        root = PROJECT_ROOT
-        config_path = root / "config" / "config.toml"
+        root = REAL_PROJECT_ROOT
+        config_path = root / "key" / "manus_config" / "config.toml"
         if config_path.exists():
             return config_path
-        example_path = root / "config" / "config.example.toml"
+        example_path = root / "key" / "manus_config" / "config.example.toml"
         if example_path.exists():
             return example_path
         raise FileNotFoundError("No configuration file found in config directory")

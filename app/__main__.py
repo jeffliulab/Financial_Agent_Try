@@ -16,7 +16,6 @@ project_root = Path(__file__).parent.parent  # 假设当前文件是在app目录
 if str(project_root) not in sys.path:
     sys.path.append(str(project_root))
 
-
 # 本地应用导入
 try:
     from open_manus.app.agent.manus import Manus
@@ -32,30 +31,36 @@ except ImportError as e:
         async def cleanup(self):
             print("模拟清理Manus资源")
 
+
+# =====================================================================
+# API客户端初始化部分
+# =====================================================================
+# 初始化OpenAI客户端，配置为使用DeepSeek的API服务
+# 注意：这里的API密钥是硬编码的，在实际应用中应使用环境变量或配置文件
+# IMPORT APP MAIN KEY
+try:
+    from key.key import MAIN_APP_KEY, MAIN_APP_URL
+except ImportError:
+    print(f"ERROR: NO KEY CAN BE IMPORTED")
+
+
+client = OpenAI(
+    api_key=MAIN_APP_KEY,
+    base_url=MAIN_APP_URL
+)
+
+# =====================================================================
+# 配置部分
+# =====================================================================
+# 用于控制是否隐藏TOOLS指令内容的开关
+HIDE_TOOLS_CONTENT = False
+
+
 # =====================================================================
 # 日志配置部分
 # =====================================================================
 # 使用更详细的日志配置，方便排查问题
 from logging.handlers import RotatingFileHandler
-
-# 创建控制台处理器
-console_handler = logging.StreamHandler(sys.stdout)
-console_handler.setLevel(logging.INFO)
-
-# 设置格式器 - 包含时间戳、日志器名称、日志级别和消息
-formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
-console_handler.setFormatter(formatter)
-
-# 配置根日志记录器
-root_logger = logging.getLogger()
-root_logger.setLevel(logging.INFO)
-
-# 清除任何现有的处理器
-for handler in root_logger.handlers[:]:
-    root_logger.removeHandler(handler)
-
-# 添加新的控制台处理器
-root_logger.addHandler(console_handler)
 
 # 创建日志目录
 log_dir = os.path.join(os.path.dirname(__file__), "log")
@@ -65,44 +70,81 @@ os.makedirs(log_dir, exist_ok=True)
 log_filename = time.strftime("%Y-%m-%d_%H-%M-%S") + ".log"
 log_filepath = os.path.join(log_dir, log_filename)
 
-# 创建文件处理器
+# 创建专门的open_manus日志文件处理器
+manus_log_filepath = os.path.join(log_dir, f"manus_{log_filename}")
+
+# 配置根日志记录器 - 先配置根记录器，确保全局设置生效
+root_logger = logging.getLogger()
+root_logger.setLevel(logging.INFO)
+
+# 清除任何现有的处理器
+for handler in root_logger.handlers[:]:
+    root_logger.removeHandler(handler)
+
+# 创建和配置控制台处理器
+console_handler = logging.StreamHandler(sys.stdout)
+console_handler.setLevel(logging.INFO)
+formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
+console_handler.setFormatter(formatter)
+root_logger.addHandler(console_handler)
+
+# 创建和配置文件处理器
 file_handler = RotatingFileHandler(
     log_filepath,
     maxBytes=10 * 1024 * 1024,  # 10 MB
     backupCount=5,  # 保留5个备份文件
     encoding='utf-8'
 )
-
-# 设置日志级别和格式
 file_handler.setLevel(logging.INFO)
-file_formatter = logging.Formatter('%(asctime)s - %(name)s - %(levelname)s - %(message)s')
-file_handler.setFormatter(file_formatter)
-
-# 将文件处理器添加到根日志记录器
+file_handler.setFormatter(formatter)  # 使用相同的格式器
 root_logger.addHandler(file_handler)
+
+# 捕获警告信息到日志
+logging.captureWarnings(True)
+
+# 确保第三方库的日志也能被捕获
+for logger_name in ['urllib3', 'browser_use', 'openai', 'asyncio']:
+    third_party_logger = logging.getLogger(logger_name)
+    third_party_logger.setLevel(logging.INFO)
+    # 确保传播到根记录器
+    third_party_logger.propagate = True
+
+# 配置open_manus的日志输出
+manus_file_handler = RotatingFileHandler(
+    manus_log_filepath,
+    maxBytes=10 * 1024 * 1024,  # 10 MB
+    backupCount=5,
+    encoding='utf-8'
+)
+manus_file_handler.setLevel(logging.INFO)
+manus_file_handler.setFormatter(formatter)
+
+# 配置open_manus相关的日志记录器
+for logger_name in [
+    'open_manus', 
+    'open_manus.app.agent.base', 
+    'open_manus.app.agent.manus', 
+    'open_manus.app.agent.toolcall',
+    'open_manus.app.llm', 
+    'open_manus.app.tool'
+]:
+    try:
+        manus_logger = logging.getLogger(logger_name)
+        manus_logger.setLevel(logging.INFO)
+        manus_logger.addHandler(manus_file_handler)
+        manus_logger.addHandler(console_handler)  # 同时输出到控制台
+        # 设置为不传播到根记录器，避免重复记录
+        manus_logger.propagate = False
+    except Exception as e:
+        print(f"无法配置{logger_name}日志记录器: {e}")
 
 # 配置模块级别的日志记录器
 logger = logging.getLogger(__name__)
 
 # 记录应用启动日志
 logger.info(f"应用启动，日志保存至: {log_filepath}")
+logger.info(f"Open Manus日志保存至: {manus_log_filepath}")
 
-
-# =====================================================================
-# 配置部分
-# =====================================================================
-# 用于控制是否隐藏TOOLS指令内容的开关
-HIDE_TOOLS_CONTENT = True
-
-# =====================================================================
-# API客户端初始化部分
-# =====================================================================
-# 初始化OpenAI客户端，配置为使用DeepSeek的API服务
-# 注意：这里的API密钥是硬编码的，在实际应用中应使用环境变量或配置文件
-client = OpenAI(
-    api_key="sk-9d7449254ec14790a086ed6dd90c9a21",  # 请替换为实际的API密钥
-    base_url="https://api.deepseek.com"  # DeepSeek API的基础URL
-)
 
 # =====================================================================
 # 工具处理模块
@@ -189,7 +231,20 @@ class ToolsProcessor:
                     # 添加主程序的处理器
                     for handler in root_logger.handlers:
                         if handler not in manus_logger.handlers:
-                            manus_logger.addHandler(handler)
+                            # 如果是文件处理器，创建一个新的处理器指向同一个文件
+                            # 这样可以避免潜在的文件锁定问题
+                            if isinstance(handler, logging.FileHandler):
+                                try:
+                                    file_path = handler.baseFilename
+                                    new_handler = logging.FileHandler(file_path, mode='a', encoding='utf-8')
+                                    new_handler.setFormatter(handler.formatter)
+                                    new_handler.setLevel(handler.level)
+                                    manus_logger.addHandler(new_handler)
+                                except (AttributeError, IOError) as e:
+                                    logger.warning(f"为{logger_name}创建文件处理器时出错: {e}")
+                            else:
+                                # 对于非文件处理器(如控制台处理器)，直接添加引用
+                                manus_logger.addHandler(handler)
                     
                 except Exception as e:
                     logger.warning(f"配置{logger_name}日志时出错: {e}")
@@ -203,7 +258,9 @@ class ToolsProcessor:
         except Exception as e:
             logger.warning(f"配置Open Manus日志时出错: {e}")
             return {}
-    
+        
+
+
     @staticmethod
     def restore_manus_logging(original_configs):
         """恢复open_manus的原始日志配置"""
@@ -255,6 +312,11 @@ class ToolsProcessor:
             # 创建Manus代理实例
             agent = Manus()
             
+
+
+            #########################################
+            ########### TOOLS CHAIN - MANUS #########
+            #########################################
             try:
                 # 确保prompt非空
                 if not content.strip():
@@ -268,8 +330,8 @@ class ToolsProcessor:
                 
                 # 这里返回固定的成功消息
                 logger.info("Open Manus工具链执行完成")
-                return "FINISH TOOLS 工具已经调用，请查阅具体结果！"
-                return "{工具已经调用！}"
+                return "工具使用已经完毕，请参考控制台获悉具体操作内容和结果。"
+                # return "{工具已经调用！}"
                 
             except Exception as e:
                 logger.error(f"执行Open Manus工具链时出错: {e}")
@@ -363,7 +425,7 @@ class ToolsProcessor:
             # 如果TOOLS状态为TRUE，则处理工具请求并将结果添加到消息中
             tools_result = ToolsProcessor.process_tools_request(tools_content)
             # 构建最终回复，将工具执行结果添加到清理后的消息后面
-            final_message = f"{cleaned_message}\n\n[工具回复]: {tools_result}"
+            final_message = f"{cleaned_message}\n\n[工具执行结果]: {tools_result}"
             return final_message
         else:
             # 如果TOOLS状态为FALSE，则直接返回清理后的消息
@@ -424,11 +486,12 @@ async def chat_with_cfo(conversation, user_message: str):
         "我知道你问的问题，不需要特别搜索。[[TOOLS:FALSE][无]]"
         "我可以帮你搜索并下载论文Attention is All You Need[[TOOLS:TRUE][使用浏览器搜索论文 Attention is All you Need并找到pdf文件并下载]]"
         "让我来帮你整理特斯拉的最新财报[[TOOLS:TRUE][搜索并下载特斯拉最新财报]]"
-        "[[TOOLS:FALSE][]]"
-        "我知道你问的问题，不需要特别搜索。[[TOOLS:FALSE][]]"
+        "您的问题很简单，用Excel就能计算。我来帮您进行计算。[[TOOLS:TRUE][用Excel计算用户请求的数据...]]"
+        "我知道你问的问题，不需要特别搜索。[[TOOLS:FALSE][无]]"
 
         Always include [[TOOLS STATUS][PROMPT]]
         请总是在回复的最后标注[[TOOLS STATUS][PROMPT]]
+        对于包含具体内容的PROMPT，请在PROMPT中包含具体的工具请求和请求的内容。
         """
     )
 

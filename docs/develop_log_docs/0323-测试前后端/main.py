@@ -31,7 +31,7 @@ async def rate_limit_exceeded_handler(request: Request, exc):
 
 # ✅ 初始化 DeepSeek（兼容 OpenAI SDK）
 client = OpenAI(
-    api_key="sk-9d7449254ec14790a086ed6dd90c9a21",
+    api_key="..."
     base_url="https://api.deepseek.com"
 )
 

@@ -7,7 +7,7 @@
 [llm]
 model = "deepseek-chat"                # 你可以选择其他 OpenAI 模型，例如 gpt-3.5-turbo
 base_url = "https://api.deepseek.com"     # OpenAI API 端点
-api_key = "sk-9d7449254ec14790a086ed6dd90c9a21"             # 请将此处替换为你实际的 OpenAI API Key
+api_key = "...."             # 请将此处替换为你实际的 OpenAI API Key
 # max_tokens = 2048                           # 最大 token 数量，根据需要调整
 # temperature = 0.7                           # 控制生成文本的随机性（0.0 为确定性）
 
