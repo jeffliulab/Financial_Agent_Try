@@ -325,11 +325,22 @@ class ToolsProcessor:
                 
                 logger.info(f"向Open Manus提交请求: {content}")
                 
+                """
+                这里是把整理好的工具PROMPT内容发送给Manus
+                """
+
                 # 调用Manus代理的run方法执行工具链
                 await agent.run(content)
                 
                 # 这里返回固定的成功消息
                 logger.info("Open Manus工具链执行完成")
+
+                print("FLAG-2")
+                print("FLAG-2")
+                print("FLAG-2")
+                print("FLAG-2")
+                print("FLAG-2")
+
                 return "工具使用已经完毕，请参考控制台获悉具体操作内容和结果。"
                 # return "{工具已经调用！}"
                 
@@ -377,6 +388,10 @@ class ToolsProcessor:
                     )
                     result_container.append(result)
                     logger.info("异步任务执行完成")
+
+                    # 工具执行完毕，回到这里
+
+
                 except Exception as e:
                     logger.error(f"线程执行出错: {e}")
                     result_container.append(f"工具处理出错: {str(e)}")
@@ -552,18 +567,29 @@ async def chat_with_cfo(conversation, user_message: str):
             # 短暂延迟，避免过快更新导致界面不响应
             await asyncio.sleep(0.05)
 
+    """
+    聊天窗口回复流程/聊天对话/聊天框/对话框
+    """
+
     # 完整的LLM回复
     final_response = "".join(partial_response)
     
-    # 使用ToolsProcessor处理LLM回复
+    # 使用ToolsProcessor处理LLM回复 (识别隐藏内容)
     processed_response = ToolsProcessor.process_message(final_response)
     
     # 更新对话历史中的最后一条助手回复
     if updated_conv[-1]["role"] == "assistant":
         updated_conv[-1]["content"] = processed_response
     
+    print("🧾 processed_response =", processed_response)
+    print("📝 updated_conv[-1]:", updated_conv[-1])
+    print("📤 yield to frontend:\n", updated_conv[-1]["content"])
+
+    
     # 最后一次返回完整对话历史，生成已结束
     yield updated_conv, "", False
+
+
 
 # =====================================================================
 # Gradio用户界面部分
